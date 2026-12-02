@@ -297,7 +297,7 @@
   },
   "rz7amf54es": {
    "meta": {
-    "last_checked": "2026-12-01T03:51:01+00:00",
+    "last_checked": "2026-12-02T11:47:17+00:00",
     "visa": {
      "country": "CA",
      "code": "required",
@@ -501,6 +501,13 @@
      "min_bag": null,
      "airline": "Hainan, WestJet",
      "stops": 2
+    },
+    {
+     "t": "2026-12-02T11:47:17+00:00",
+     "min": 5062,
+     "min_bag": null,
+     "airline": "Hainan, WestJet",
+     "stops": 2
     }
    ],
    "latest": [
@@ -512,21 +519,14 @@
      "bag": "unknown"
     },
     {
-     "price": 5288,
-     "airline": "Air Canada, EVA Air, Uni Airways",
-     "stops": 2,
-     "minutes": 1629,
-     "bag": "unknown"
-    },
-    {
-     "price": 5318,
+     "price": 5319,
      "airline": "Korean Air, WestJet",
      "stops": 2,
      "minutes": 1040,
      "bag": "unknown"
     },
     {
-     "price": 5510,
+     "price": 5509,
      "airline": "China Airlines, WestJet",
      "stops": 2,
      "minutes": 2180,
@@ -540,43 +540,50 @@
      "bag": "unknown"
     },
     {
-     "price": 6085,
+     "price": 5853,
+     "airline": "Air Canada, Korean Air",
+     "stops": 2,
+     "minutes": 1299,
+     "bag": "unknown"
+    },
+    {
+     "price": 5853,
+     "airline": "Air Canada, Korean Air",
+     "stops": 2,
+     "minutes": 1344,
+     "bag": "unknown"
+    },
+    {
+     "price": 5853,
+     "airline": "Air Canada, Korean Air",
+     "stops": 2,
+     "minutes": 1399,
+     "bag": "unknown"
+    },
+    {
+     "price": 6046,
+     "airline": "Alaska, Korean Air",
+     "stops": 2,
+     "minutes": 1145,
+     "bag": "unknown"
+    },
+    {
+     "price": 6308,
+     "airline": "China Airlines, WestJet",
+     "stops": 2,
+     "minutes": 1495,
+     "bag": "unknown"
+    },
+    {
+     "price": 6588,
      "airline": "China Airlines, WestJet",
      "stops": 2,
      "minutes": 1030,
-     "bag": "unknown"
-    },
-    {
-     "price": 6977,
-     "airline": "China Eastern, WestJet",
-     "stops": 1,
-     "minutes": 1095,
-     "bag": "unknown"
-    },
-    {
-     "price": 7230,
-     "airline": "Air Canada",
-     "stops": 1,
-     "minutes": 939,
-     "bag": "unknown"
-    },
-    {
-     "price": 8597,
-     "airline": "Delta, WestJet",
-     "stops": 1,
-     "minutes": 885,
-     "bag": "unknown"
-    },
-    {
-     "price": 10133,
-     "airline": "China Eastern, WestJet",
-     "stops": 1,
-     "minutes": 875,
      "bag": "unknown"
     }
    ]
   }
  },
- "updated": "2026-12-01T03:51:01+00:00",
+ "updated": "2026-12-02T11:47:17+00:00",
  "currency": "CNY"
 }
