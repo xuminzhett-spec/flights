@@ -297,7 +297,7 @@
   },
   "rz7amf54es": {
    "meta": {
-    "last_checked": "2026-12-05T21:16:37+00:00",
+    "last_checked": "2026-12-06T21:16:15+00:00",
     "visa": {
      "country": "CA",
      "code": "required",
@@ -529,6 +529,13 @@
      "min_bag": null,
      "airline": "Hainan, WestJet",
      "stops": 2
+    },
+    {
+     "t": "2026-12-06T21:16:15+00:00",
+     "min": 5072,
+     "min_bag": null,
+     "airline": "Hainan, WestJet",
+     "stops": 2
     }
    ],
    "latest": [
@@ -550,7 +557,7 @@
      "price": 5319,
      "airline": "Korean Air, WestJet",
      "stops": 2,
-     "minutes": 1435,
+     "minutes": 1525,
      "bag": "unknown"
     },
     {
@@ -571,14 +578,7 @@
      "price": 5853,
      "airline": "Air Canada, Korean Air",
      "stops": 2,
-     "minutes": 1509,
-     "bag": "unknown"
-    },
-    {
-     "price": 6046,
-     "airline": "Alaska, Korean Air",
-     "stops": 2,
-     "minutes": 1145,
+     "minutes": 1359,
      "bag": "unknown"
     },
     {
@@ -589,22 +589,29 @@
      "bag": "unknown"
     },
     {
-     "price": 6140,
-     "airline": "Air Canada",
-     "stops": 1,
-     "minutes": 939,
+     "price": 6089,
+     "airline": "Korean Air, WestJet",
+     "stops": 2,
+     "minutes": 1100,
      "bag": "unknown"
     },
     {
-     "price": 6589,
+     "price": 6309,
      "airline": "China Airlines, WestJet",
      "stops": 2,
      "minutes": 1030,
+     "bag": "unknown"
+    },
+    {
+     "price": 7230,
+     "airline": "Air Canada",
+     "stops": 1,
+     "minutes": 939,
      "bag": "unknown"
     }
    ]
   }
  },
- "updated": "2026-12-05T21:16:37+00:00",
+ "updated": "2026-12-06T21:16:15+00:00",
  "currency": "CNY"
 }
