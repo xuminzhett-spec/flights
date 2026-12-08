@@ -297,7 +297,7 @@
   },
   "rz7amf54es": {
    "meta": {
-    "last_checked": "2026-12-06T21:16:15+00:00",
+    "last_checked": "2026-12-08T02:58:09+00:00",
     "visa": {
      "country": "CA",
      "code": "required",
@@ -536,6 +536,13 @@
      "min_bag": null,
      "airline": "Hainan, WestJet",
      "stops": 2
+    },
+    {
+     "t": "2026-12-08T02:58:09+00:00",
+     "min": 5072,
+     "min_bag": null,
+     "airline": "Hainan, WestJet",
+     "stops": 2
     }
    ],
    "latest": [
@@ -547,21 +554,14 @@
      "bag": "unknown"
     },
     {
-     "price": 5293,
+     "price": 5294,
      "airline": "Air Canada, EVA Air",
      "stops": 2,
      "minutes": 1094,
      "bag": "unknown"
     },
     {
-     "price": 5319,
-     "airline": "Korean Air, WestJet",
-     "stops": 2,
-     "minutes": 1525,
-     "bag": "unknown"
-    },
-    {
-     "price": 5509,
+     "price": 5510,
      "airline": "China Airlines, WestJet",
      "stops": 2,
      "minutes": 2180,
@@ -575,28 +575,28 @@
      "bag": "unknown"
     },
     {
-     "price": 5853,
-     "airline": "Air Canada, Korean Air",
+     "price": 6046,
+     "airline": "Alaska, Korean Air",
      "stops": 2,
-     "minutes": 1359,
+     "minutes": 1290,
      "bag": "unknown"
     },
     {
      "price": 6089,
      "airline": "Korean Air, WestJet",
      "stops": 2,
-     "minutes": 1135,
+     "minutes": 1300,
      "bag": "unknown"
     },
     {
      "price": 6089,
      "airline": "Korean Air, WestJet",
      "stops": 2,
-     "minutes": 1100,
+     "minutes": 1160,
      "bag": "unknown"
     },
     {
-     "price": 6309,
+     "price": 6310,
      "airline": "China Airlines, WestJet",
      "stops": 2,
      "minutes": 1030,
@@ -608,10 +608,17 @@
      "stops": 1,
      "minutes": 939,
      "bag": "unknown"
+    },
+    {
+     "price": 7907,
+     "airline": "Delta, WestJet",
+     "stops": 1,
+     "minutes": 885,
+     "bag": "unknown"
     }
    ]
   }
  },
- "updated": "2026-12-06T21:16:15+00:00",
+ "updated": "2026-12-08T02:58:09+00:00",
  "currency": "CNY"
 }
