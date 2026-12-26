@@ -297,7 +297,7 @@
   },
   "rz7amf54es": {
    "meta": {
-    "last_checked": "2026-12-25T19:18:25+00:00",
+    "last_checked": "2026-12-26T18:04:33+00:00",
     "visa": {
      "country": "CA",
      "code": "required",
@@ -669,14 +669,35 @@
      "min_bag": null,
      "airline": "Air Canada",
      "stops": 1
+    },
+    {
+     "t": "2026-12-26T18:04:33+00:00",
+     "min": 3639,
+     "min_bag": null,
+     "airline": "Hong Kong Airlines, WestJet",
+     "stops": 2
     }
    ],
    "latest": [
+    {
+     "price": 3639,
+     "airline": "Hong Kong Airlines, WestJet",
+     "stops": 2,
+     "minutes": 1314,
+     "bag": "unknown"
+    },
     {
      "price": 4550,
      "airline": "Air Canada",
      "stops": 1,
      "minutes": 939,
+     "bag": "unknown"
+    },
+    {
+     "price": 4816,
+     "airline": "EVA Air, WestJet",
+     "stops": 2,
+     "minutes": 2160,
      "bag": "unknown"
     },
     {
@@ -708,6 +729,13 @@
      "bag": "unknown"
     },
     {
+     "price": 6952,
+     "airline": "Cathay Pacific, WestJet",
+     "stops": 2,
+     "minutes": 1420,
+     "bag": "unknown"
+    },
+    {
      "price": 8778,
      "airline": "Delta, WestJet",
      "stops": 1,
@@ -717,6 +745,6 @@
    ]
   }
  },
- "updated": "2026-12-25T19:18:25+00:00",
+ "updated": "2026-12-26T18:04:33+00:00",
  "currency": "CNY"
 }
