@@ -297,7 +297,7 @@
   },
   "rz7amf54es": {
    "meta": {
-    "last_checked": "2026-12-28T23:21:38+00:00",
+    "last_checked": "2026-12-29T20:46:15+00:00",
     "visa": {
      "country": "CA",
      "code": "required",
@@ -690,6 +690,13 @@
      "min_bag": null,
      "airline": "Hainan, WestJet",
      "stops": 2
+    },
+    {
+     "t": "2026-12-29T20:46:15+00:00",
+     "min": 4472,
+     "min_bag": null,
+     "airline": "Hainan, WestJet",
+     "stops": 2
     }
    ],
    "latest": [
@@ -708,17 +715,17 @@
      "bag": "unknown"
     },
     {
-     "price": 5205,
+     "price": 5204,
      "airline": "China Airlines, WestJet",
      "stops": 2,
      "minutes": 2180,
      "bag": "unknown"
     },
     {
-     "price": 5627,
+     "price": 5678,
      "airline": "JAL, WestJet",
      "stops": 2,
-     "minutes": 990,
+     "minutes": 1230,
      "bag": "unknown"
     },
     {
@@ -726,6 +733,20 @@
      "airline": "China Airlines, WestJet",
      "stops": 2,
      "minutes": 1030,
+     "bag": "unknown"
+    },
+    {
+     "price": 6747,
+     "airline": "JAL, WestJet",
+     "stops": 2,
+     "minutes": 990,
+     "bag": "unknown"
+    },
+    {
+     "price": 6870,
+     "airline": "China Eastern, Condor, WestJet",
+     "stops": 2,
+     "minutes": 2040,
      "bag": "unknown"
     },
     {
@@ -738,6 +759,6 @@
    ]
   }
  },
- "updated": "2026-12-28T23:21:38+00:00",
+ "updated": "2026-12-29T20:46:15+00:00",
  "currency": "CNY"
 }
