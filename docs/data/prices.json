@@ -297,7 +297,7 @@
   },
   "rz7amf54es": {
    "meta": {
-    "last_checked": "2026-12-29T20:46:15+00:00",
+    "last_checked": "2026-12-30T23:45:39+00:00",
     "visa": {
      "country": "CA",
      "code": "required",
@@ -697,16 +697,16 @@
      "min_bag": null,
      "airline": "Hainan, WestJet",
      "stops": 2
+    },
+    {
+     "t": "2026-12-30T23:45:39+00:00",
+     "min": 4550,
+     "min_bag": null,
+     "airline": "Air Canada",
+     "stops": 1
     }
    ],
    "latest": [
-    {
-     "price": 4472,
-     "airline": "Hainan, WestJet",
-     "stops": 2,
-     "minutes": 3000,
-     "bag": "unknown"
-    },
     {
      "price": 4550,
      "airline": "Air Canada",
@@ -715,10 +715,17 @@
      "bag": "unknown"
     },
     {
-     "price": 5204,
-     "airline": "China Airlines, WestJet",
+     "price": 4937,
+     "airline": "Delta",
      "stops": 2,
-     "minutes": 2180,
+     "minutes": 1258,
+     "bag": "unknown"
+    },
+    {
+     "price": 5072,
+     "airline": "Hainan, WestJet",
+     "stops": 2,
+     "minutes": 3000,
      "bag": "unknown"
     },
     {
@@ -729,10 +736,10 @@
      "bag": "unknown"
     },
     {
-     "price": 5707,
-     "airline": "China Airlines, WestJet",
-     "stops": 2,
-     "minutes": 1030,
+     "price": 5727,
+     "airline": "Delta, WestJet",
+     "stops": 1,
+     "minutes": 885,
      "bag": "unknown"
     },
     {
@@ -743,22 +750,15 @@
      "bag": "unknown"
     },
     {
-     "price": 6870,
-     "airline": "China Eastern, Condor, WestJet",
+     "price": 9376,
+     "airline": "China Airlines, WestJet",
      "stops": 2,
-     "minutes": 2040,
-     "bag": "unknown"
-    },
-    {
-     "price": 8778,
-     "airline": "Delta, WestJet",
-     "stops": 1,
-     "minutes": 885,
+     "minutes": 1030,
      "bag": "unknown"
     }
    ]
   }
  },
- "updated": "2026-12-29T20:46:15+00:00",
+ "updated": "2026-12-30T23:45:39+00:00",
  "currency": "CNY"
 }
