@@ -297,7 +297,7 @@
   },
   "rz7amf54es": {
    "meta": {
-    "last_checked": "2026-12-31T20:31:16+00:00",
+    "last_checked": "2027-01-01T20:51:21+00:00",
     "visa": {
      "country": "CA",
      "code": "required",
@@ -711,6 +711,13 @@
      "min_bag": null,
      "airline": "Air Canada",
      "stops": 1
+    },
+    {
+     "t": "2027-01-01T20:51:21+00:00",
+     "min": 4550,
+     "min_bag": null,
+     "airline": "Air Canada",
+     "stops": 1
     }
    ],
    "latest": [
@@ -722,13 +729,6 @@
      "bag": "unknown"
     },
     {
-     "price": 4887,
-     "airline": "United",
-     "stops": 2,
-     "minutes": 1423,
-     "bag": "unknown"
-    },
-    {
      "price": 5072,
      "airline": "Hainan, WestJet",
      "stops": 2,
@@ -736,10 +736,17 @@
      "bag": "unknown"
     },
     {
-     "price": 6078,
+     "price": 5677,
+     "airline": "JAL, WestJet",
+     "stops": 2,
+     "minutes": 1230,
+     "bag": "unknown"
+    },
+    {
+     "price": 6079,
      "airline": "Korean Air, WestJet",
      "stops": 2,
-     "minutes": 1340,
+     "minutes": 1534,
      "bag": "unknown"
     },
     {
@@ -766,6 +773,6 @@
    ]
   }
  },
- "updated": "2026-12-31T20:31:16+00:00",
+ "updated": "2027-01-01T20:51:21+00:00",
  "currency": "CNY"
 }
